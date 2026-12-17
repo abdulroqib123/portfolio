@@ -1,6 +1,6 @@
-/* ==========================================================================
+/* 
    DESIGN SYSTEM & CUSTOM PROPERTIES
-   ========================================================================== */
+    */
 :root {
   /* Color Palette - Minimalist Premium Gallery Vibe */
   --bg-main: #000000;
@@ -37,16 +37,16 @@
   --space-lg: 3rem;
 
   --max-width: 1040px;
-  --radius-sm: 6px;
-  --radius-md: 10px;
+  --radius-sm: 16px;
+  --radius-md: 32px;
 
   --border-clean: 1px solid #1c1c1e;
   --transition-smooth: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* ==========================================================================
+/* 
    BASE & STRUCTURE SETUP
-   ========================================================================== */
+    */
 html {
   scroll-behavior: smooth;
   box-sizing: border-box;
@@ -121,9 +121,9 @@ section {
   }
 }
 
-/* ==========================================================================
+/* 
    NAVIGATION HEADER ARCHITECTURE
-   ========================================================================== */
+    */
 header {
   position: sticky;
   top: 12px;
@@ -181,9 +181,9 @@ nav a.active::after {
   border-radius: 2px;
 }
 
-/* ==========================================================================
+/* 
    HERO / DISPLAY AREA
-   ========================================================================== */
+    */
 #hero {
   justify-content: center;
   align-items: center;
@@ -191,7 +191,6 @@ nav a.active::after {
   gap: 12px;
   padding: var(--space-lg) var(--space-sm);
   background: linear-gradient(180deg, #0a0a0a 0%, #000000 100%);
-  border: var(--border-clean);
   border-radius: var(--radius-md);
 }
 
@@ -228,9 +227,9 @@ nav a.active::after {
   76%, 100% { content: "universe"; color: #af52de; }
 }
 
-/* ==========================================================================
+/* 
    GENERIC CARD CONTAINER SHELL
-   ========================================================================== */
+    */
 .cards {
   background: var(--bg-card);
   border: var(--border-clean);
@@ -257,11 +256,10 @@ h2 {
   text-align: left;
 }
 
-/* ==========================================================================
+/* 
    SKILLS MATRIX ENHANCEMENTS (Eliminating Dead Space)
-   ========================================================================== */
+    */
 #skills {
-  max-width: 760px; /* Restricts layout expansion on desktop */
   margin: var(--space-lg) auto;
   padding: var(--space-lg);
 }
@@ -317,9 +315,9 @@ h2 {
   transform: translateY(-2px);
 }
 
-/* ==========================================================================
+/* 
    THE SCYBUD GALLERY (MUSEUM WINGS)
-   ========================================================================== */
+    */
 .museum-header {
   text-align: center;
   margin-bottom: var(--space-md);
@@ -426,9 +424,9 @@ h2 {
   margin: 0 0 var(--space-md) 0;
 }
 
-/* ==========================================================================
+/* 
    BUTTONS AND INTERACTIVE PLACARDS
-   ========================================================================== */
+    */
 .btn, .btn-placard {
   display: inline-block;
   text-align: center;
@@ -463,9 +461,9 @@ h2 {
   border-color: #ffffff;
 }
 
-/* ==========================================================================
+/* 
    CONTACT PORTAL ENHANCEMENTS (Compact Terminal Layout)
-   ========================================================================== */
+    */
 #contact {
   max-width: 500px; /* Pinpoints the form width to stop horizontal bleeding */
   margin: var(--space-lg) auto;
@@ -584,9 +582,9 @@ h2 {
   }
 }
 
-/* ==========================================================================
+/* 
    FOOTER ARCHITECTURE
-   ========================================================================== */
+    */
 footer {
   text-align: center;
   padding: var(--space-md) var(--space-sm);
@@ -597,9 +595,9 @@ footer {
   margin-top: var(--space-lg);
 }
 
-/* ==========================================================================
+/* 
    RESPONSIVE DESIGN ADAPTATIONS (MOBILE)
-   ========================================================================== */
+    */
 #menuicon {
   display: none;
 }
@@ -640,6 +638,7 @@ footer {
     width: 260px;
     height: 100dvh;
     background: #050505;
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
     border-right: var(--border-clean);
     z-index: 1000;
     padding: var(--space-md);
